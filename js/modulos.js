@@ -37,6 +37,11 @@ const mostrarPersonas = () => {
 };
 
 //funcion para buscar Personas por nombre o dni
+const personas=JSON.parse(localStorage.getItem("personas"))|| [];
+const buscarPersonas=personas.filter(p=>{
+    return p.nombre==nombreBuscar|| p.DNI==dniBuscar;
+   
+}); mostrarPersonas(buscarPersonas);
 
 //funcion Listado de Personas con filtros de busqueda por nombre y/o dni
 

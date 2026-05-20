@@ -47,6 +47,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     //evento "submit" formulario buscar
+    const form_buscar=document.querySelector("#form-buscar");
+    form_buscar.addEventListener("submit", (e)=>{
+        e.preventDefault();
+        const nombreBuscar= form_buscar.nombre.value;
+        const dniBuscar=form_buscar.dni.value;
+        buscarPersonas(nombreBuscar, dniBuscar);
+    })
    
 
     //boton limpiar filtros
